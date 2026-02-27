@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(0, 0%, 40%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width: 95%;
+    max-width: 450px;
+    background-color: hsl(0, 0%, 20%);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1{
+    color: whitesmoke;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    background-color: blue;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+h3{
+    color: rgba(251, 0, 255, 0.904);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.choices{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+button{
+    flex: 1;
+    font-size: 2.5rem;
+    background-color: aquamarine;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    padding: 10px;
+    margin: 5px;
+    transition: 0.2s ease;
+}
+
+button:hover{
+    background-color: hsl(160, 100%, 85%);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+.YouVsComputer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 2rem;
+    background-color: bisque;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.YouVsComputer span{
+    display: block;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+.vs{
+    color: blueviolet;
+    font-weight: bold;
+}
+
+#result{
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.results{
+    display: flex;
+    justify-content: space-between;
+}
+
+.results div{
+    flex: 1;
+    background-color: tomato;
+    margin: 5px;
+    color: white;
+    font-size: 1rem;
+    padding: 12px;
+    border-radius: 20px;
+}
+
+#result.tie{
+    background-color: hsl(210, 20%, 60%);
+    color: hsl(0, 0%, 15%);
+}
+
+#result.lose{
+    background-color: hsl(0, 75%, 55%);
+    color: white;
+}
+
+#result.win{
+    background-color: hsl(140, 65%, 45%);
+    color: white;
+}
+
+@media (max-width: 350px) {
+    h1{
+        font-size: 1.5rem;
+    }
+
+    button{
+        font-size: 2rem;
+    }
+
+    .YouVsComputer{
+        font-size: 1.5rem;
+    }
+}

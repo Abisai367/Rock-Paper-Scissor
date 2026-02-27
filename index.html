@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.png">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock Paper Scissors</h1>
+        <h3>Choose your Move</h3>
+        <div class="choices">
+            <button id="rock" onclick="compare('rock')">✊</button>
+            <button id="paper" onclick="compare('paper')">✋</button>
+            <button id="scissors" onclick="compare('scissors')">✌️</button>
+        </div>
+
+        <div class="YouVsComputer">
+            <div>🧑‍🦰<br><span>Your Choice</span></div>
+            <div class="vs">VS</div>
+            <div>🤖<br><span>Computer's Choice</span></div>
+        </div>
+        <div id="result" ></div>
+        <div class="results">
+            <div>You: <span id="yourResults">0</span></div>
+            <div>Computer: <span id="computerResults">0</span></div>
+        </div>
+
+    </div>
+    
+
+    <script src="index.js"></script>
+</body>
+</html>
